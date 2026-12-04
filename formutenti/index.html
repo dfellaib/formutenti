@@ -10,93 +10,9 @@
 </head>
 <!-- min-vh-100 + d-flex align-items-center centrano il blocco al centro dello schermo -->
 
-<body class="bg-light min-vh-100 d-flex align-items-center justify-content-center py-4">
 
-  <div class="container">
-    <div class="row justify-content-center">
-      <!-- Limita la larghezza massima su schermi molto grandi per mantenere le proporzioni dello schizzo -->
-      <div class="col-12 col-xl-10">
-
-        <div class="card shadow-sm rounded-4 border-1 p-4 p-md-5 bg-white">
-
-          <!-- SEZIONE 1: Intestazione -->
-          <div class="border-bottom pb-4 mb-5 text-center">
-            <h2 class="fw-semibold mb-0">CRUD Base</h2>
-          </div>
-
-          <!-- Corpo: justify-content-between spinge le due colonne ai lati opposti creando ampio spazio centrale -->
-          <div class="row justify-content-between gy-5 gx-md-5">
-
-            <!-- SEZIONE 2: Colonna Sinistra - Aggiungi Utente -->
-            <div class="col-md-5">
-              <h5 class="fw-bold text-uppercase mb-4">Aggiungi Utente</h5>
-              <form id="formUtente">
-                <div class="mb-3">
-                  <label for="nome" class="form-label fw-medium">Nome</label>
-                  <input type="text" class="form-control form-control-lg" id="nome" required>
-                </div>
-                <div class="mb-4">
-                  <label for="cognome" class="form-label fw-medium">Cognome</label>
-                  <input type="text" class="form-control form-control-lg" id="cognome" required>
-                </div>
-                <button type="submit" class="btn btn-success px-4 py-2 fw-medium">Aggiungi</button>
-              </form>
-            </div>
-
-            <!-- SEZIONE 3: Colonna Destra - Utenti Registrati -->
-            <div class="col-md-6">
-              <h5 class="fw-bold text-uppercase mb-4">Utenti Registrati</h5>
-              <div class="table-responsive">
-                <table class="table align-middle mb-0">
-                  <thead>
-                    <tr class="border-bottom border-dark-subtle">
-                      <th scope="col" class="pb-3 fw-semibold">nome</th>
-                      <th scope="col" class="pb-3 fw-semibold">cognome</th>
-                      <th scope="col" class="pb-3 fw-semibold text-end pe-3">azioni</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td class="py-3">Davide</td>
-                      <td class="py-3">Fella</td>
-                      <td class="py-3 text-end">
-                        <div class="d-inline-flex gap-2">
-                          <button class="btn btn-warning btn-sm text-white px-3">Modifica</button>
-                          <button class="btn btn-danger btn-sm px-3">Cancella</button>
-                        </div>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td class="py-3">Anna</td>
-                      <td class="py-3">Rossi</td>
-                      <td class="py-3 text-end">
-                        <div class="d-inline-flex gap-2">
-                          <button class="btn btn-warning btn-sm text-white px-3">Modifica</button>
-                          <button class="btn btn-danger btn-sm px-3">Cancella</button>
-                        </div>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td class="py-3 border-0">Marco</td>
-                      <td class="py-3 border-0">Paoli</td>
-                      <td class="py-3 border-0 text-end">
-                        <div class="d-inline-flex gap-2">
-                          <button class="btn btn-warning btn-sm text-white px-3">Modifica</button>
-                          <button class="btn btn-danger btn-sm px-3">Cancella</button>
-                        </div>
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </div>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 
 </body>
 
